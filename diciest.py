@@ -1,3 +1,4 @@
+
 #!/usr/bin/env python3
 """D&D Digital Dice Roller - Roll in style with cute animations!"""
 
